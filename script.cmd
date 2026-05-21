@@ -978,7 +978,7 @@ call :dk_act
 call :dk_checkperm
 if defined _perm (
 echo:
-call :dk_color %Green% "%winos% is permanently activated with a digital license. Twój %winos% został aktywowany"
+call :dk_color %Green% "Twoj %winos% zostal aktywowany"
 goto :dl_final
 )
 
@@ -1220,7 +1220,7 @@ if defined UBR (set "fullbuild=%%G.!UBR!") else (set "fullbuild=%%G.%%H")
 )
 
 ::ED1echo Checking OS Info                        [%winos% ^| %fullbuild% ^| %osarch%]
-echo Aktywacja trwa. Proszę czekać
+echo Aktywacja trwa. Prosze czekac
 exit /b
 
 ::  Check SKU value
